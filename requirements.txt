@@ -1,0 +1,8 @@
+langgraph
+langchain-core
+langchain-ollama
+streamlit
+pandas
+yfinance
+python-dotenv
+ddgs
